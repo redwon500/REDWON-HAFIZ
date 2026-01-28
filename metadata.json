@@ -1,0 +1,7 @@
+{
+  "name": "Nex App",
+  "description": "A comprehensive e-commerce platform featuring a robust user application for ordering and an integrated admin panel for full system control, including inventory, orders, and user management.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
